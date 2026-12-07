@@ -1,0 +1,14 @@
+version: v0.2
+artifactType: rule_manifest
+dataLabel: "演示配置：规则为虚构示例。"
+effectiveDate: "2024-01-01"
+rules:
+  - ruleId: RULE-CONTRACT-AMOUNT-V0.2
+    path: data/rules/contract_amount_v0.2.json
+  - ruleId: RULE-INVOICE-AMOUNT-V0.2
+    path: data/rules/invoice_amount_v0.2.json
+  - ruleId: RULE-LOGISTICS-DATE-V0.2
+    path: data/rules/logistics_date_v0.2.json
+  - ruleId: RULE-RECEIVABLE-CONFIRMATION-V0.2
+    path: data/rules/receivable_confirmation_v0.2.json
+statusMapping: { match: "吻合", concern: "存疑", missing: "缺失" }

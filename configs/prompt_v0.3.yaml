@@ -1,0 +1,16 @@
+version: v0.3
+artifactType: verification_prompt
+dataLabel: "演示配置：不调用真实 LLM、OCR 或 MCP。"
+effectiveDate: "2024-01-01"
+inputContract:
+  applicationDataset: data/cases/applications.json
+  ocrDataset: data/ocr/ocr_extractions.json
+  mcpDataset: data/mcp/simulated_responses.json
+  rulesDirectory: data/rules
+outputContract:
+  itemStatuses: ["吻合", "存疑", "缺失"]
+  requireEvidenceRefs: true
+  prohibitUnsupportedConclusion: true
+instructions:
+  - "逐项输出合同、发票、物流、债权凭证和企业主体的核验状态。"
+  - "工具超时或证据不存在时输出缺失，不得伪造成功。"

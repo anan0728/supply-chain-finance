@@ -1,0 +1,1 @@
+{"ruleId":"RULE-ENTERPRISE-IDENTITY-V0.3","dataLabel":"演示数据：本地虚构规则片段。","documentType":"enterprise","verificationItem":"enterprise_identity","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》企业主体辅助核验章节","content":"Mock 企业登记返回名称应与融资企业一致；工具失败、超时或主体不符时待人工核验。"}

@@ -1,0 +1,1 @@
+{"ruleId":"RULE-RECEIVABLE-CONFIRMATION-V0.3","dataLabel":"演示数据：本地虚构规则片段。","documentType":"receivable_confirmation","verificationItem":"receivable_confirmation","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》债权确认章节","content":"材料或确权签章缺失为缺失，确认主体不可读为待人工核验，确认主体不符为存疑。"}

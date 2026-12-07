@@ -1,0 +1,499 @@
+{
+  "datasetId": "scf-demo-v2.1",
+  "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+  "demoData": true,
+  "records": [
+    {
+      "applicationId": "APP-2024-001",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "华东金属材料有限公司",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "inconsistent",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-01-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-001-1",
+          "status": "inconsistent",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-001-1",
+            "amount": 600000
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-001-2",
+          "status": "inconsistent",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-001-2",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-002",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业2",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-002-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-002-1",
+            "amount": 300000
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-002-2",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-002-2",
+            "amount": 300000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-003",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业3",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-003-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-003-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-004",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业4",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-005",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业5",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-005-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-005-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-006",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业6",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-006-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-006-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-007",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业7",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-007-1",
+          "status": "failed",
+          "latencyMs": 150,
+          "data": null,
+          "error": {
+            "code": "DEMO_TOOL_FAILED",
+            "message": "演示发票工具failed"
+          }
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-008",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业8",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-008-1",
+          "status": "timeout",
+          "latencyMs": 10000,
+          "data": null,
+          "error": {
+            "code": "TOOL_TIMEOUT",
+            "message": "演示发票工具timeout"
+          }
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-009",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业9",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-009-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-009-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-010",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业10",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-010-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-010-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-011",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业11",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-011-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-011-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-012",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业12",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-012-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-012-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-013",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "responses": [
+        {
+          "tool": "enterprise_registry",
+          "status": "success",
+          "latencyMs": 120,
+          "data": {
+            "registeredName": "演示融资材料企业13",
+            "active": true
+          },
+          "error": null
+        },
+        {
+          "tool": "logistics_trace",
+          "status": "success",
+          "latencyMs": 130,
+          "data": {
+            "shipDate": "2024-03-01"
+          },
+          "error": null
+        },
+        {
+          "tool": "invoice_check",
+          "invoiceNo": "INV-APP-2024-013-1",
+          "status": "success",
+          "latencyMs": 150,
+          "data": {
+            "invoiceNo": "INV-APP-2024-013-1",
+            "amount": 600000
+          },
+          "error": null
+        }
+      ]
+    }
+  ]
+}

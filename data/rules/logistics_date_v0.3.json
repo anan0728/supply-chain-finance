@@ -1,0 +1,1 @@
+{"ruleId":"RULE-LOGISTICS-DATE-V0.3","dataLabel":"演示数据：本地虚构规则片段。","documentType":"logistics_document","verificationItem":"logistics_date","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》交货单日期章节","content":"交货单发货日期早于合同签订日为存疑；缺少日期、日期冲突、工具不可用时待人工核验。"}

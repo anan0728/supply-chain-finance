@@ -1,0 +1,1 @@
+{"ruleId":"RULE-INVOICE-AMOUNT-TOTAL-V0.3","dataLabel":"演示数据：本地虚构规则片段。","documentType":"invoice","verificationItem":"invoice_amount_total","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》发票汇总章节","content":"按号码去重，仅汇总可读取且可关联融资企业及核心或上一手企业的发票；合计不足为存疑，资料缺失为缺失，字段或关联不明确为待人工核验。"}

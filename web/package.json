@@ -1,0 +1,9 @@
+{
+  "name": "@scf-demo/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "dev": "vite --config vite.config.ts --host 0.0.0.0", "build": "tsc -b && vite build --config vite.config.ts", "preview": "vite preview --config vite.config.ts --host 0.0.0.0", "typecheck": "tsc --noEmit" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "react-router-dom": "latest" },
+  "devDependencies": { "@types/react": "^19.0.10", "@types/react-dom": "^19.0.4" }
+}

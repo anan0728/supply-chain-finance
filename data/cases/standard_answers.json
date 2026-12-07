@@ -1,0 +1,2025 @@
+{
+  "datasetId": "scf-demo-v2.1",
+  "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+  "demoData": true,
+  "schemaVersion": "2.0",
+  "samples": [
+    {
+      "applicationId": "APP-2024-001",
+      "answerId": "ANSWER-APP-2024-001",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "缺失",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "sellerName",
+          "value": "华东金属材料有限公司"
+        },
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "buyerName",
+          "value": "浩德智链制造集团"
+        },
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-001"
+        },
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "amount",
+          "value": 1280000
+        },
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-001-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-001-1"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-1",
+          "key": "issuerName",
+          "value": "华东金属材料有限公司"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-1",
+          "key": "recipientName",
+          "value": "浩德智链制造集团"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-2",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-001-2"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-2",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-2",
+          "key": "issuerName",
+          "value": "华东金属材料有限公司"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-2",
+          "key": "recipientName",
+          "value": "浩德智链制造集团"
+        },
+        {
+          "attachmentId": "APP-2024-001-invoice-2",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-001-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-01-01"
+        },
+        {
+          "attachmentId": "APP-2024-001-logistics_document-1",
+          "key": "recipientName",
+          "value": "浩德智链制造集团"
+        },
+        {
+          "attachmentId": "APP-2024-001-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "浩德智链制造集团"
+        },
+        {
+          "attachmentId": "APP-2024-001-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": false
+        },
+        {
+          "attachmentId": "APP-2024-001-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-001-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-001-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "存疑",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-001-invoice-1",
+            "APP-2024-001-invoice-2"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "存疑",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-001-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "缺失",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-001-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "主案例：发票不足、交货单发货早于签约、缺确权签章；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-002",
+      "answerId": "ANSWER-APP-2024-002",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "吻合",
+      "decision": "pass",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-002"
+        },
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-002-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-002-1"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-1",
+          "key": "amount",
+          "value": 300000
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-2",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-002-2"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-2",
+          "key": "amount",
+          "value": 300000
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-2",
+          "key": "issuerName",
+          "value": "演示融资材料企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-2",
+          "key": "recipientName",
+          "value": "演示核心制造企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-invoice-2",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-002-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-002-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业2"
+        },
+        {
+          "attachmentId": "APP-2024-002-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-002-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-002-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-002-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-002-invoice-1",
+            "APP-2024-002-invoice-2"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-002-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-002-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "正常：两张发票汇总；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-003",
+      "answerId": "ANSWER-APP-2024-003",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "存疑",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-003"
+        },
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "amount",
+          "value": 500000
+        },
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-003-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-003-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-003-1"
+        },
+        {
+          "attachmentId": "APP-2024-003-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-003-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-003-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-003-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业3"
+        },
+        {
+          "attachmentId": "APP-2024-003-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-003-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-003-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "存疑",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-003-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-003-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-003-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-003-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "融资金额超过合同金额；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-004",
+      "answerId": "ANSWER-APP-2024-004",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "缺失",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业4"
+        },
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业4"
+        },
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-004"
+        },
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-004-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-004-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-004-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业4"
+        },
+        {
+          "attachmentId": "APP-2024-004-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业4"
+        },
+        {
+          "attachmentId": "APP-2024-004-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-004-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-004-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-004-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "缺失",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-004-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-004-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "未提供发票材料；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-005",
+      "answerId": "ANSWER-APP-2024-005",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "吻合",
+      "decision": "pass",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-005"
+        },
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-005-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-005-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-005-1"
+        },
+        {
+          "attachmentId": "APP-2024-005-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-005-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-005-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-005-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业5"
+        },
+        {
+          "attachmentId": "APP-2024-005-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-005-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-005-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-005-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-005-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-005-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-005-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "上一手企业与核心企业不同；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-006",
+      "answerId": "ANSWER-APP-2024-006",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "sellerName",
+          "value": null
+        },
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "buyerName",
+          "value": null
+        },
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-006"
+        },
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-006-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-006-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-006-1"
+        },
+        {
+          "attachmentId": "APP-2024-006-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-006-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业6"
+        },
+        {
+          "attachmentId": "APP-2024-006-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业6"
+        },
+        {
+          "attachmentId": "APP-2024-006-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-006-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-006-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业6"
+        },
+        {
+          "attachmentId": "APP-2024-006-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业6"
+        },
+        {
+          "attachmentId": "APP-2024-006-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-006-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "待人工核验",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-006-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-006-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-006-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-006-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-006-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "OCR 主体字段无法读取；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-007",
+      "answerId": "ANSWER-APP-2024-007",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-007"
+        },
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-007-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-007-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-007-1"
+        },
+        {
+          "attachmentId": "APP-2024-007-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-007-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-007-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-007-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业7"
+        },
+        {
+          "attachmentId": "APP-2024-007-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-007-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-007-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-007-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "待人工核验",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-007-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-007-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-007-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具失败；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-008",
+      "answerId": "ANSWER-APP-2024-008",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-008"
+        },
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-008-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-008-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-008-1"
+        },
+        {
+          "attachmentId": "APP-2024-008-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-008-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-008-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-008-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业8"
+        },
+        {
+          "attachmentId": "APP-2024-008-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-008-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-008-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-008-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "待人工核验",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-008-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-008-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-008-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "单张发票工具模拟超时；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-009",
+      "answerId": "ANSWER-APP-2024-009",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "存疑",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示其他卖方企业"
+        },
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业9"
+        },
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-009"
+        },
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-009-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-009-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-009-1"
+        },
+        {
+          "attachmentId": "APP-2024-009-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-009-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业9"
+        },
+        {
+          "attachmentId": "APP-2024-009-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业9"
+        },
+        {
+          "attachmentId": "APP-2024-009-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-009-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-009-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业9"
+        },
+        {
+          "attachmentId": "APP-2024-009-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业9"
+        },
+        {
+          "attachmentId": "APP-2024-009-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-009-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "存疑",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-009-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-009-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-009-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-009-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-009-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "合同卖方主体不符；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-010",
+      "answerId": "ANSWER-APP-2024-010",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业10"
+        },
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业10"
+        },
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-010"
+        },
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-010-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-010-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-010-1"
+        },
+        {
+          "attachmentId": "APP-2024-010-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-010-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业10"
+        },
+        {
+          "attachmentId": "APP-2024-010-invoice-1",
+          "key": "recipientName",
+          "value": "演示无关联企业"
+        },
+        {
+          "attachmentId": "APP-2024-010-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-010-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-010-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业10"
+        },
+        {
+          "attachmentId": "APP-2024-010-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业10"
+        },
+        {
+          "attachmentId": "APP-2024-010-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-010-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-010-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-010-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "待人工核验",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-010-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-010-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-010-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "发票受票方与本交易无关联；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-011",
+      "answerId": "ANSWER-APP-2024-011",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-07-01",
+      "overall": "存疑",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-011"
+        },
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-011-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-011-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-011-1"
+        },
+        {
+          "attachmentId": "APP-2024-011-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-011-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-011-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-011-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业11"
+        },
+        {
+          "attachmentId": "APP-2024-011-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-011-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-011-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-011-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-011-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-011-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-011-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "存疑",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "融资到期日晚于债权到期依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-012",
+      "answerId": "ANSWER-APP-2024-012",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-012-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-012"
+        },
+        {
+          "attachmentId": "APP-2024-012-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-012-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-012-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-012-1"
+        },
+        {
+          "attachmentId": "APP-2024-012-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-012-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-012-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-012-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业12"
+        },
+        {
+          "attachmentId": "APP-2024-012-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-012-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-012-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-012-invoice-1"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-012-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-012-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "待人工核验",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "融资到期日缺少比较依据；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    },
+    {
+      "applicationId": "APP-2024-013",
+      "answerId": "ANSWER-APP-2024-013",
+      "dataLabel": "演示数据：全部企业名称均为虚构设定，单据、OCR 与 MCP 返回均为人工合成，不表示真实企业或查询结果。",
+      "demoData": true,
+      "financeMaturityDate": "2024-06-15",
+      "overall": "待人工核验",
+      "decision": "manual_review",
+      "expectedFields": [
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "sellerName",
+          "value": "演示融资材料企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "buyerName",
+          "value": "演示核心制造企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "contractNo",
+          "value": "HT-APP-2024-013"
+        },
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "contractDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-013-trade_contract-1",
+          "key": "paymentDate",
+          "value": "2024-06-30"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-1",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-013-1"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-1",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-1",
+          "key": "issuerName",
+          "value": "演示融资材料企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-1",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-2",
+          "key": "invoiceNo",
+          "value": "INV-APP-2024-013-1"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-2",
+          "key": "amount",
+          "value": 600000
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-2",
+          "key": "issuerName",
+          "value": "演示融资材料企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-2",
+          "key": "recipientName",
+          "value": "演示核心制造企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-invoice-2",
+          "key": "invoiceDate",
+          "value": "2024-02-15"
+        },
+        {
+          "attachmentId": "APP-2024-013-logistics_document-1",
+          "key": "shipDate",
+          "value": "2024-03-01"
+        },
+        {
+          "attachmentId": "APP-2024-013-logistics_document-1",
+          "key": "recipientName",
+          "value": "演示核心制造企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-receivable_confirmation-1",
+          "key": "confirmingParty",
+          "value": "演示核心制造企业13"
+        },
+        {
+          "attachmentId": "APP-2024-013-receivable_confirmation-1",
+          "key": "confirmationSeal",
+          "value": true
+        },
+        {
+          "attachmentId": "APP-2024-013-receivable_confirmation-1",
+          "key": "dueDate",
+          "value": "2024-06-30"
+        }
+      ],
+      "verificationItems": [
+        {
+          "itemId": "contract_party_relation",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-013-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "contract_amount",
+          "documentType": "trade_contract",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-013-trade_contract-1"
+          ]
+        },
+        {
+          "itemId": "invoice_amount_total",
+          "documentType": "invoice",
+          "status": "待人工核验",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-013-invoice-1",
+            "APP-2024-013-invoice-2"
+          ]
+        },
+        {
+          "itemId": "logistics_date",
+          "documentType": "logistics_document",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-013-logistics_document-1"
+          ]
+        },
+        {
+          "itemId": "receivable_confirmation",
+          "documentType": "receivable_confirmation",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": [
+            "APP-2024-013-receivable_confirmation-1"
+          ]
+        },
+        {
+          "itemId": "finance_maturity_date",
+          "documentType": "date",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        },
+        {
+          "itemId": "enterprise_identity",
+          "documentType": "enterprise",
+          "status": "吻合",
+          "expectedBasis": "重复发票不得重复计入；按 V2 演示规则逐项比对。",
+          "evidenceRefs": []
+        }
+      ]
+    }
+  ]
+}

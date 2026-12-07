@@ -1,0 +1,1 @@
+{"ruleId":"RULE-CONTRACT-PARTY-V0.3","dataLabel":"演示数据：规则文本为本地虚构示例。","documentType":"trade_contract","verificationItem":"contract_party_relation","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》主体关系章节","content":"贸易合同卖方应为融资企业，买方应为核心企业或上一手企业。主体字段缺失、简称歧义或不一致时不得自动通过，应输出存疑或待人工核验并保留引用片段。"}

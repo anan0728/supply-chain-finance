@@ -1,0 +1,20 @@
+.eval-picker { background: #fff; border: 1px solid #e7e9ef; border-radius: 12px; padding: 20px; margin: 16px 0; }
+.eval-picker fieldset { min-width: 0; border: 0; margin: 0; padding: 0; }
+.eval-picker legend { padding: 0; font-size: 16px; font-weight: 650; }
+.scope-options, .selection-tools, .eval-run, .eval-focus { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.scope-options { gap: 24px; margin: 12px 0; }
+.scope-options label, .eval-case-id { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; }
+.eval-picker input[type=radio], .eval-picker input[type=checkbox] { width: 16px; height: 16px; margin: 0; accent-color: #4f46e5; }
+.eval-filters { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 12px; margin: 16px 0 8px; }
+.eval-filters label { min-width: 0; font-size: 13px; }
+.eval-filters input, .eval-filters select { width: 100%; margin: 4px 0 0; }
+.eval-picker .muted, .selection-tools { font-size: 13px; }
+.selection-tools { margin: 14px 0 8px; }
+.selection-tools span { margin-right: auto; }
+.eval-picker .table-scroll { max-height: 26rem; overflow: auto; }
+.eval-picker th { position: sticky; top: 0; background: #f6f7f9; }
+.eval-focus { gap: 6px; margin: 2px 0; }
+.eval-run { justify-content: space-between; border-top: 1px solid #e7e9ef; padding-top: 12px; }
+.eval-run strong { color: #4338ca; }
+.eval-picker .table-scroll, .eval-picker .empty { margin-bottom: 12px; }
+@media (max-width: 700px) { .eval-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } .eval-picker { padding: 14px; } }

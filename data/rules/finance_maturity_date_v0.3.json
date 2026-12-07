@@ -1,0 +1,1 @@
+{"ruleId":"RULE-FINANCE-MATURITY-V0.3","dataLabel":"演示数据：规则文本为本地虚构示例。","documentType":"trade_contract","verificationItem":"finance_maturity_date","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》期限章节","content":"融资到期日应与合同付款日、发票账期或债权到期日比较。缺少可比较资料时应保留已有证据并标记待人工核验。"}

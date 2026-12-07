@@ -1,0 +1,1 @@
+{"ruleId":"RULE-PROCUREMENT-SUPPORT-V0.3","dataLabel":"演示数据：规则文本为本地虚构示例。","documentType":"procurement_supporting_document","verificationItem":"procurement_support","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》采购佐证章节","content":"上一手企业与核心企业不同时，应提供可关联上一手企业的采购佐证材料；未提供时标记待补件并要求人工核验。两者相同时本项不适用。"}

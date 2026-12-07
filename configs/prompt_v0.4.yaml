@@ -1,0 +1,11 @@
+version: v0.4
+artifactType: verification_prompt
+dataLabel: "演示配置：不调用真实 LLM、OCR 或 MCP。"
+effectiveDate: "2026-11-20"
+outputContract:
+  itemStatuses: ["吻合", "存疑", "缺失", "待补件", "待人工核验", "不适用"]
+  requireEvidenceRefs: true
+  prohibitUnsupportedConclusion: true
+instructions:
+  - "按固定 FSM 逐项输出主体关系、合同、发票汇总、交货单日期、债权确认和融资到期日结论。"
+  - "缺少证据片段且无工具返回时降级为待人工核验；金额高风险项不得自动通过。"

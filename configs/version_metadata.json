@@ -1,0 +1,40 @@
+{
+  "dataLabel": "演示数据：本地合成样本与配置版本。",
+  "datasetId": "scf-demo-v2.0",
+  "schemaVersion": "2.0",
+  "sampleCount": 13,
+  "executionMode": "rule-simulator-no-llm",
+  "metricDefinitionVersion": "v3",
+  "artifacts": [
+    {
+      "name": "applications",
+      "version": "v2.0",
+      "path": "data/cases/applications.json"
+    },
+    {
+      "name": "standard_answers",
+      "version": "v2.0",
+      "path": "data/cases/standard_answers.json"
+    },
+    {
+      "name": "ocr",
+      "version": "v2.0",
+      "path": "data/ocr/ocr_extractions.json"
+    },
+    {
+      "name": "mcp",
+      "version": "v2.0",
+      "path": "data/mcp/simulated_responses.json"
+    },
+    {
+      "name": "rules",
+      "version": "v0.3",
+      "path": "configs/rules_v0.3.yaml"
+    },
+    {
+      "name": "prompt",
+      "version": "v0.4",
+      "path": "configs/prompt_v0.4.yaml"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+version: v0.3
+artifactType: rule_manifest
+dataLabel: "演示配置：规则为虚构示例，不访问外部服务。"
+effectiveDate: "2026-11-20"
+rules:
+  - { ruleId: RULE-CONTRACT-PARTY-V0.3, path: data/rules/contract_party_relation_v0.3.json }
+  - { ruleId: RULE-PROCUREMENT-SUPPORT-V0.3, path: data/rules/procurement_support_v0.3.json }
+  - { ruleId: RULE-FINANCE-MATURITY-V0.3, path: data/rules/finance_maturity_date_v0.3.json }
+  - { ruleId: RULE-CONTRACT-AMOUNT-V0.3, path: data/rules/contract_amount_v0.3.json }
+  - { ruleId: RULE-INVOICE-AMOUNT-TOTAL-V0.3, path: data/rules/invoice_amount_total_v0.3.json }
+  - { ruleId: RULE-LOGISTICS-DATE-V0.3, path: data/rules/logistics_date_v0.3.json }
+  - { ruleId: RULE-RECEIVABLE-CONFIRMATION-V0.3, path: data/rules/receivable_confirmation_v0.3.json }
+  - { ruleId: RULE-ENTERPRISE-IDENTITY-V0.3, path: data/rules/enterprise_identity_v0.3.json }
+statusMapping: { match: "吻合", concern: "存疑", missing: "缺失", pending: "待补件", manual: "待人工核验", notApplicable: "不适用" }

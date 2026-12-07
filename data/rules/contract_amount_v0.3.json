@@ -1,0 +1,1 @@
+{"ruleId":"RULE-CONTRACT-AMOUNT-V0.3","dataLabel":"演示数据：本地虚构规则片段。","documentType":"trade_contract","verificationItem":"contract_amount","version":"v0.3","effectiveDate":"2026-11-20","source":"演示版《贸易背景核验规则集》合同金额章节","content":"融资金额不得超过合同金额；任何金额差异必须人工确认，字段不可读或冲突时待人工核验。"}

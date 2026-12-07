@@ -1,0 +1,1 @@
+{"ruleId":"RULE-CONTRACT-AMOUNT-V0.4","dataLabel":"项目内配置的核验规则。","documentType":"trade_contract","verificationItem":"contract_amount","version":"v0.4","effectiveDate":"2026-11-24","source":"项目内《贸易背景核验规则集》合同金额章节","content":"融资金额不大于合同金额时为吻合；融资金额超过合同金额时为存疑；字段不可读或冲突时待人工核验。"}
